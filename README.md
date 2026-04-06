@@ -163,7 +163,7 @@ A complete Postman collection is included in this repository.
 
 👉 Click below to download and import into Postman:
 
-[Download Postman Collection](https://github.com/your-username/your-repo/blob/main/finance-backend.postman_collection.json)
+[Download Postman Collection](https://github.com/debesh993/finance-backend-assignment/blob/main/finance-backend.postman_collection.json)
 
 ### How to use:
 
